@@ -1,0 +1,102 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>The Excretory Hub 5.0 — Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo">Excretory Hub <span>5.0</span></div>
+    </div>
+    <nav class="nav">
+      <a href="#home">Beranda</a>
+      <a href="#peta">Peta Organ</a>
+      <a href="#kuis">Kuis</a>
+      <a href="#forum">Forum</a>
+    </nav>
+  </header>
+
+  <main id="home" class="hero">
+    <div class="hero-inner">
+      <h1>Eksplorasi Sistem Ekskresi secara Interaktif</h1>
+      <p class="lead">Jelajahi Ginjal, Hati, Paru-paru, dan Kulit dengan animasi dan kuis.</p>
+
+      <div class="cta-row">
+        <button id="startBtn" class="btn primary">🚀 Mulai Eksplorasi</button>
+        <a class="btn outline" href="#peta">📍 Lihat Peta Organ</a>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><div class="num">4</div><div class="label">Organ Utama</div></div>
+        <div class="stat"><div class="num">10+</div><div class="label">Video Pembelajaran</div></div>
+        <div class="stat"><div class="num">15+</div><div class="label">Soal HOTS</div></div>
+      </div>
+    </div>
+  </main>
+
+  <section id="peta" class="peta-organ">
+    <h2>Peta Organ</h2>
+    <div class="grid-organs">
+      <div class="card organ" data-organ="Ginjal">
+        <img src="assets/kidney.png" alt="ginjal">
+        <h3>Ginjal</h3>
+      </div>
+      <div class="card organ" data-organ="Hati">
+        <img src="assets/liver.png" alt="hati">
+        <h3>Hati</h3>
+      </div>
+      <div class="card organ" data-organ="Paru-paru">
+        <img src="assets/lungs.png" alt="paru-paru">
+        <h3>Paru-paru</h3>
+      </div>
+      <div class="card organ" data-organ="Kulit">
+        <img src="assets/skin.png" alt="kulit">
+        <h3>Kulit</h3>
+      </div>
+    </div>
+  </section>
+
+  <section id="kuis" class="kuis">
+    <h2>Kuis Singkat</h2>
+    <div class="quiz-card">
+      <p>Contoh: Organ manakah yang berfungsi menyaring darah?</p>
+      <div class="choices">
+        <button class="choice">Hati</button>
+        <button class="choice">Ginjal</button>
+        <button class="choice">Paru-paru</button>
+      </div>
+      <div id="quizFeedback" class="feedback"></div>
+    </div>
+  </section>
+
+  <section id="forum" class="forum">
+    <h2>Forum Diskusi Siswa</h2>
+    <p class="sub">Tanyakan, jelaskan, dan berbagi pemahamanmu di sini.</p>
+
+    <div id="threadList" class="thread-list">
+      <div class="thread">
+        <div class="meta">Topik: Gangguan Ginjal — <span class="time">1 hari lalu</span></div>
+        <div class="content">Bagaimana cara mencegah batu ginjal pada remaja?</div>
+        <div class="actions"><button class="btn small">Balas</button> <button class="btn small outline">Like</button></div>
+      </div>
+    </div>
+
+    <form id="postForm" class="post-form">
+      <textarea id="postText" placeholder="Tulis pertanyaan atau pendapatmu..." rows="3"></textarea>
+      <div class="form-row"><button type="submit" class="btn primary small">Kirim</button></div>
+    </form>
+
+    <p class="note">Forum ini demo — link topik nyata bisa diarahkan ke <code>/forum/...</code></p>
+  </section>
+
+  <footer class="site-footer">
+    <div>© The Excretory Hub 5.0 — Demo</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
